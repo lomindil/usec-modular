@@ -1,0 +1,4 @@
+--patch-module
+catpoint.security=_
+--add-reads
+catpoint.security=ALL-UNNAMED
